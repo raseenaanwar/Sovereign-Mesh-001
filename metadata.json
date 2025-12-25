@@ -1,0 +1,5 @@
+{
+  "name": "MNEE Autonomous Supply Mesh (ASM)",
+  "description": "A 'Prompt-to-Payment' engine enabling AI Agents to autonomously negotiate and transact using MNEE for services and resources.",
+  "requestFramePermissions": []
+}
